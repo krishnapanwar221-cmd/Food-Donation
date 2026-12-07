@@ -1,0 +1,649 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f9f7;
+    color: #333;
+}
+
+/* NAVBAR */
+
+header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.navbar {
+    min-height: 82px;
+    padding: 15px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #276749;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #f3a83b;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #249b65;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 615px;
+    background:
+    linear-gradient(rgba(0,40,25,0.65),
+    rgba(0,40,25,0.45)),
+    url("https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1800")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.hero-content {
+    max-width: 720px;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #ffbf55;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #239b64;
+    color: white;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #18764b;
+    transform: translateY(-2px);
+}
+
+/* GENERAL SECTION */
+
+.section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #285d45;
+}
+
+.section h2 span {
+    color: #f2a83b;
+}
+
+.section-text {
+    max-width: 750px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.feature-card {
+    padding: 35px 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.feature-card h3 {
+    color: #269b65;
+    margin-bottom: 15px;
+}
+
+/* DONATION FORM */
+
+.donate-section {
+    background: #eef6ef;
+}
+
+.donation-form,
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.donation-form label {
+    text-align: left;
+    color: #555;
+}
+
+/* FOOD CARDS */
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.food-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 22px;
+}
+
+.food-info h3 {
+    color: #276749;
+    margin-bottom: 15px;
+}
+
+.food-info p {
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.available-tag {
+    display: inline-block;
+    background: #d9f5e5;
+    color: #18834d;
+    padding: 7px 12px;
+    border-radius: 20px;
+    margin-top: 8px;
+}
+
+/* NOTIFICATION SETTINGS */
+
+.notification-section {
+    background: #eef6ef;
+}
+
+.notification-box {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.notification-option {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    text-align: left;
+    padding: 20px 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.notification-option h3 {
+    font-size: 17px;
+    color: #285d45;
+    margin-bottom: 7px;
+}
+
+.notification-option p {
+    font-size: 14px;
+    color: #777;
+}
+
+.notification-option input {
+    width: 20px;
+    height: 20px;
+    accent-color: #239b64;
+    cursor: pointer;
+}
+
+.notification-box .main-btn {
+    margin-top: 25px;
+    width: 100%;
+}
+
+.test-btn,
+.save-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.test-btn {
+    background: #f3a83b;
+    color: white;
+}
+
+.save-btn {
+    background: #285d45;
+    color: white;
+}
+
+.status {
+    margin-top: 15px;
+    color: #239b64;
+}
+
+/* FOOTER */
+
+footer {
+    background: #193e2d;
+    color: white;
+    padding: 35px;
+    text-align: center;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #ffbf55;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .navbar {
+        padding: 15px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 82px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .hero {
+        min-height: 500px;
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 55px 5%;
+    }
+
+    .donation-form,
+    .contact-form,
+    .notification-box {
+        padding: 20px;
+    }
+}
+
+/* =================================
+   PROFESSIONAL CONTACT SECTION
+================================= */
+
+.contact-section {
+    padding: 80px 8%;
+    background: #f3f8f4;
+}
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.small-heading {
+    color: #239b64;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.contact-heading h2 {
+    font-size: 42px;
+    color: #285d45;
+    margin: 12px 0;
+}
+
+.contact-heading h2 span {
+    color: #f3a83b;
+}
+
+.contact-heading p {
+    color: #777;
+    font-size: 17px;
+}
+
+
+/* MAIN WRAPPER */
+
+.contact-wrapper {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.09);
+}
+
+
+/* LEFT SIDE */
+
+.contact-info {
+    background: linear-gradient(145deg, #174c36, #279966);
+    color: white;
+    padding: 45px 35px;
+}
+
+.contact-info h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-info > p {
+    line-height: 1.8;
+    color: #e3f4e9;
+    margin-bottom: 35px;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 28px 0;
+}
+
+.contact-icon {
+    min-width: 48px;
+    height: 48px;
+    background: rgba(255,255,255,0.17);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+}
+
+.contact-detail h3 {
+    font-size: 17px;
+    margin-bottom: 6px;
+}
+
+.contact-detail p {
+    font-size: 14px;
+    color: #e3f4e9;
+    overflow-wrap: anywhere;
+}
+
+.contact-social {
+    margin-top: 45px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.contact-social h3 {
+    color: #ffcb6a;
+    margin-bottom: 10px;
+}
+
+
+/* RIGHT SIDE */
+
+.contact-form-area {
+    padding: 45px 40px;
+}
+
+.contact-form-area h2 {
+    color: #285d45;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.form-subtitle {
+    color: #888;
+    margin-bottom: 28px;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #444;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce4dd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #fbfdfb;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #239b64;
+    box-shadow: 0 0 0 3px rgba(35,155,100,0.1);
+}
+
+.form-group textarea {
+    height: 125px;
+    resize: vertical;
+}
+
+
+/* BUTTONS */
+
+.whatsapp-btn,
+.gmail-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.whatsapp-btn {
+    background: #239b64;
+}
+
+.whatsapp-btn:hover {
+    background: #18764b;
+    transform: translateY(-2px);
+}
+
+.gmail-btn {
+    background: #e95b4d;
+}
+
+.gmail-btn:hover {
+    background: #c94236;
+    transform: translateY(-2px);
+}
+
+#contactStatus {
+    text-align: center;
+    color: #239b64;
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .contact-form-area {
+        padding: 35px 25px;
+    }
+
+    .contact-heading h2 {
+        font-size: 34px;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .contact-section {
+        padding: 55px 5%;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-heading p {
+        font-size: 15px;
+    }
+}

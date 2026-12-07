@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare - Food Donation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            Food<span>Share.</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#donate">Donate Food</a>
+            <a href="#available">Available Food</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Share Food,<br>
+            <span>Spread Happiness</span>
+        </h1>
+
+        <p>
+            Don't waste food. Share your extra food with
+            people who need it. Together we can make a difference.
+        </p>
+
+        <a href="#donate" class="main-btn">Donate Food Now</a>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section" id="about">
+    <h2>About <span>FoodShare</span></h2>
+
+    <p class="section-text">
+        FoodShare is a food donation platform that connects
+        food donors with people in need. Our mission is to
+        reduce food waste and fight hunger.
+    </p>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>Reduce Food Waste</h3>
+            <p>Save extra food from being wasted.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Help People</h3>
+            <p>Provide food to people who need it.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Build Community</h3>
+            <p>Connect donors and food receivers.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DONATE FOOD SECTION -->
+<section class="section donate-section" id="donate">
+    <h2>Donate <span>Food</span></h2>
+
+    <form id="donationForm" class="donation-form">
+
+        <input type="text" id="donorName"
+            placeholder="Your Name" required>
+
+        <input type="text" id="foodName"
+            placeholder="Food Name" required>
+
+        <input type="number" id="quantity"
+            placeholder="Quantity (Number of meals)" min="1" required>
+
+        <input type="text" id="location"
+            placeholder="Pickup Location" required>
+
+        <input type="tel" id="phone"
+            placeholder="Contact Number" required>
+
+        <label for="expiry">Food Available Until</label>
+        <input type="datetime-local" id="expiry" required>
+
+        <textarea id="description"
+            placeholder="Food Description"></textarea>
+
+        <button type="submit" class="main-btn">
+            Submit Donation
+        </button>
+
+    </form>
+</section>
+
+<!-- AVAILABLE FOOD -->
+<section class="section" id="available">
+    <h2>Available <span>Food</span></h2>
+
+    <div class="food-container" id="foodContainer">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700"
+                alt="Healthy food">
+
+            <div class="food-info">
+                <h3>Healthy Vegetable Meal</h3>
+                <p>Quantity: 10 meals</p>
+                <p>Location: Mathura</p>
+                <span class="available-tag">Available</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- PROFESSIONAL CONTACT SECTION -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <span class="small-heading">GET IN TOUCH</span>
+        <h2>Contact <span>Us</span></h2>
+        <p>Have questions or want to help? We'd love to hear from you!</p>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <!-- LEFT CONTACT INFORMATION -->
+
+        <div class="contact-info">
+
+            <h2>Let's Connect!</h2>
+
+            <p>
+                Together, we can reduce food waste and help
+                people in need. Contact our FoodShare team.
+            </p>
+
+            <div class="contact-detail">
+                <div class="contact-icon">✉</div>
+                <div>
+                    <h3>Email Us</h3>
+                    <p>your-email@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">☎</div>
+                <div>
+                    <h3>Call Us</h3>
+                    <p>+91 XXXXX XXXXX</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <div class="contact-icon">📍</div>
+                <div>
+                    <h3>Our Location</h3>
+                    <p>Mathura, Uttar Pradesh, India</p>
+                </div>
+            </div>
+
+            <div class="contact-social">
+                <h3>We are here to help!</h3>
+                <p>Share food, spread happiness.</p>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT CONTACT FORM -->
+
+        <div class="contact-form-area">
+
+            <h2>Send Us a Message</h2>
+
+            <p class="form-subtitle">
+                Fill out the form and choose how to contact us.
+            </p>
+
+            <form id="contactForm">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input
+                            type="text"
+                            id="contactName"
+                            placeholder="Enter your name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your Email</label>
+                        <input
+                            type="email"
+                            id="contactEmail"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input
+                        type="tel"
+                        id="contactPhone"
+                        placeholder="Enter your phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input
+                        type="text"
+                        id="contactSubject"
+                        placeholder="Enter message subject"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Your Message</label>
+                    <textarea
+                        id="contactMessage"
+                        placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="button"
+                    class="whatsapp-btn"
+                    id="whatsappBtn">
+                    Send via WhatsApp
+                </button>
+
+                <button type="button"
+                    class="gmail-btn"
+                    id="gmailBtn">
+                    Send via Gmail
+                </button>
+
+                <p id="contactStatus"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <h2>FoodShare.</h2>
+    <p>Share Food, Spread Happiness.</p>
+    <p>© 2026 FoodShare. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
